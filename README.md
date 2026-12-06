@@ -17,11 +17,11 @@ Learning something new every day on the path to becoming a full-stack developer.
 
 ### Backend
 
-![Backend](https://skillicons.dev/icons?i=nodejs)
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs)
 
 ### Databases
 
-![Databases](https://skillicons.dev/icons?i=mysql,postgres,supabase)
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,supabase,prisma)
 
 ### Tools
 
