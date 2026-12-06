@@ -7,21 +7,13 @@ Learning something new every day on the path to becoming a full-stack developer.
 
 ## Tech Stack
 
-### Languages
-
-![Languages](https://skillicons.dev/icons?i=js,ts,java,php,py)
-
 ### Frontend
 
-![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
 
 ### Backend
 
-![Backend](https://skillicons.dev/icons?i=nodejs,nestjs)
-
-### Databases
-
-![Databases](https://skillicons.dev/icons?i=mysql,postgres,supabase,prisma)
+![Backend](https://skillicons.dev/icons?i=java,php,nodejs,py,mysql,postgres,supabase)
 
 ### Tools
 
