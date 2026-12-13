@@ -34,7 +34,7 @@ Learning something new every day on the path to becoming a full-stack developer.
 
 ### Frameworks & Runtime
 
-![Frameworks](https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark)
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,nestjs&theme=dark)
 
 ### Database & Tools
 
