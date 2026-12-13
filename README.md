@@ -8,9 +8,6 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F857A6&center=true&vCenter=true&width=520&lines=Student+Developer;Building+my+first+web+%26+mobile+app;Aspiring+Full-Stack+Developer" alt="Typing SVG" />
-</a>
 
 ![Status](https://img.shields.io/badge/Status-Learning-8E2DE2?style=for-the-badge)
 ![Goal](https://img.shields.io/badge/Goal-Full--Stack_Developer-C13584?style=for-the-badge)
